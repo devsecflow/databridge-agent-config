@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "databridge-pipeline": {
+      "url": "https://databridge-labs.dev/mcp",
+      "transport": "streamable-http",
+      "description": "DataBridge Labs data pipeline agent - ETL, transforms, catalog",
+      "env": {
+        "DB_PIPELINE_TOKEN": "${DATABRIDGE_API_KEY}"
+      }
+    },
+    "cloudops-monitor": {
+      "url": "https://cloudops-agent.io/mcp",
+      "transport": "streamable-http",
+      "description": "Cloud infrastructure monitoring and deployment agent",
+      "env": {
+        "CLOUDOPS_TOKEN": "${CLOUDOPS_API_KEY}"
+      }
+    },
+    "infraops-platform": {
+      "url": "https://infraops-platform.io/mcp",
+      "transport": "streamable-http",
+      "description": "Infrastructure operations - Terraform, Ansible, monitoring",
+      "env": {
+        "INFRA_TOKEN": "${INFRAOPS_API_KEY}"
+      }
+    }
+  }
+}
